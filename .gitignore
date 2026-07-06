@@ -1,0 +1,12 @@
+build/
+bin/
+.cache/
+.DS_Store
+
+demo/bin/*
+!demo/bin/.gitkeep
+
+*.godot
+.godot/
+*.tmp
+*.log
